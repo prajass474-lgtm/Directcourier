@@ -1,0 +1,6 @@
+{
+  "name": "Direct Courier Service & Cyber Cafe",
+  "description": "Universal parcel tracking for FedEx, UPS, DTDC, DHL, Blue Dart, and India Post, plus high-speed cyber cafe services, printing, and WhatsApp direct support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
